@@ -2,14 +2,14 @@ package main
 
 import (
 	"context"
-	"feedsystem_video_go/internal/config"
-	"feedsystem_video_go/internal/db"
-	apphttp "feedsystem_video_go/internal/http"
-	rabbitmq "feedsystem_video_go/internal/middleware/rabbitmq"
-	rediscache "feedsystem_video_go/internal/middleware/redis"
-	"feedsystem_video_go/internal/observability"
 	"log"
 	"os"
+	"short-video-feed-system/internal/config"
+	"short-video-feed-system/internal/db"
+	apphttp "short-video-feed-system/internal/http"
+	rabbitmq "short-video-feed-system/internal/middleware/rabbitmq"
+	rediscache "short-video-feed-system/internal/middleware/redis"
+	"short-video-feed-system/internal/observability"
 	"strconv"
 	"time"
 )

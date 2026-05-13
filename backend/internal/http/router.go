@@ -1,19 +1,19 @@
 package http
 
 import (
-	"feedsystem_video_go/internal/account"
-	"feedsystem_video_go/internal/feed"
-	"feedsystem_video_go/internal/middleware/jwt"
-	"feedsystem_video_go/internal/middleware/ratelimit"
-	"feedsystem_video_go/internal/middleware/rabbitmq"
-	rediscache "feedsystem_video_go/internal/middleware/redis"
-	"feedsystem_video_go/internal/social"
-	"feedsystem_video_go/internal/video"
-	"feedsystem_video_go/internal/worker"
-	"log"
-	"time"
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"
+	"log"
+	"short-video-feed-system/internal/account"
+	"short-video-feed-system/internal/feed"
+	"short-video-feed-system/internal/middleware/jwt"
+	"short-video-feed-system/internal/middleware/rabbitmq"
+	"short-video-feed-system/internal/middleware/ratelimit"
+	rediscache "short-video-feed-system/internal/middleware/redis"
+	"short-video-feed-system/internal/social"
+	"short-video-feed-system/internal/video"
+	"short-video-feed-system/internal/worker"
+	"time"
 )
 
 func SetRouter(db *gorm.DB, cache *rediscache.Client, rmq *rabbitmq.RabbitMQ) *gin.Engine {

@@ -4,9 +4,9 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"feedsystem_video_go/internal/middleware/rabbitmq"
-	"feedsystem_video_go/internal/video"
 	"log"
+	"short-video-feed-system/internal/middleware/rabbitmq"
+	"short-video-feed-system/internal/video"
 	"strings"
 
 	amqp "github.com/rabbitmq/amqp091-go"
@@ -119,4 +119,3 @@ func (w *CommentWorker) applyDelete(ctx context.Context, evt *rabbitmq.CommentEv
 	}
 	return w.comments.DeleteComment(ctx, c)
 }
-

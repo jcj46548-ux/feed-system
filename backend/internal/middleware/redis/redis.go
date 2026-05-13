@@ -4,7 +4,7 @@ import (
 	"context"
 	"crypto/rand"
 	"encoding/hex"
-	"feedsystem_video_go/internal/config"
+	"short-video-feed-system/internal/config"
 	"strconv"
 	"time"
 

@@ -1,4 +1,4 @@
-# feedsystem_video_go
+# short-video-feed-system
 
 基于 Go + Vue 的短视频 Feed 系统，覆盖账号、视频、点赞、评论、关注、推荐流、热门榜等核心场景。后端拆分为 API 服务与异步 Worker 服务，使用 Redis 优化高频读和热榜计算，使用 RabbitMQ 解耦互动事件与热度更新，支持 Docker Compose 一键启动完整环境。
 
@@ -35,7 +35,7 @@
 ├── picture/                 # 设计文档配图
 ├── test/                    # Postman 接口集合
 ├── docker-compose.yml       # 本地完整环境编排
-└── feedsystem_video_go项目设计.md
+└── 短视频Feed系统设计.md
 ```
 
 ## 快速启动
@@ -111,12 +111,5 @@ npm run dev
 - 关注模块：关注、取关、粉丝列表、关注列表。
 - Feed 模块：最新流、点赞排序流、热门榜、关注流。
 
-详细表结构、流程图和接口说明见 [feedsystem_video_go项目设计.md](feedsystem_video_go项目设计.md)。
+详细表结构、流程图和接口说明见 [短视频Feed系统设计.md](短视频Feed系统设计.md)。
 
-## 适合面试讲解的点
-
-1. 为什么 Feed 场景需要游标分页和快照分页。
-2. Redis 缓存如何处理击穿、回源和主动失效。
-3. RabbitMQ 如何将互动事件和热度计算解耦。
-4. MQ 或 Redis 异常时如何保证核心业务可用。
-5. API 服务和 Worker 服务如何拆分部署、独立扩展。

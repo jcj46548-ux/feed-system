@@ -4,10 +4,10 @@ import (
 	"context"
 	"encoding/json"
 	"errors"
-	"feedsystem_video_go/internal/middleware/rabbitmq"
-	rediscache "feedsystem_video_go/internal/middleware/redis"
-	"feedsystem_video_go/internal/video"
 	"log"
+	"short-video-feed-system/internal/middleware/rabbitmq"
+	rediscache "short-video-feed-system/internal/middleware/redis"
+	"short-video-feed-system/internal/video"
 
 	amqp "github.com/rabbitmq/amqp091-go"
 )
@@ -76,4 +76,3 @@ func (w *PopularityWorker) process(ctx context.Context, body []byte) error {
 	video.UpdatePopularityCache(ctx, w.cache, evt.VideoID, evt.Change)
 	return nil
 }
-

@@ -1,14 +1,14 @@
 package ratelimit
 
 import (
-	rediscache "feedsystem_video_go/internal/middleware/redis"
-	jwt "feedsystem_video_go/internal/middleware/jwt"
 	"fmt"
+	"github.com/gin-gonic/gin"
 	"net/http"
+	jwt "short-video-feed-system/internal/middleware/jwt"
+	rediscache "short-video-feed-system/internal/middleware/redis"
+	"strconv"
 	"strings"
 	"time"
-	"strconv"
-	"github.com/gin-gonic/gin"
 )
 
 type KeyFunc func(*gin.Context) (string, bool)

@@ -1,11 +1,11 @@
 package db
 
 import (
-	"feedsystem_video_go/internal/account"
-	"feedsystem_video_go/internal/config"
-	"feedsystem_video_go/internal/social"
-	"feedsystem_video_go/internal/video"
 	"fmt"
+	"short-video-feed-system/internal/account"
+	"short-video-feed-system/internal/config"
+	"short-video-feed-system/internal/social"
+	"short-video-feed-system/internal/video"
 
 	"gorm.io/driver/mysql"
 	"gorm.io/gorm"

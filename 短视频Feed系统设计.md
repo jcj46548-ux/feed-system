@@ -1,4 +1,4 @@
-# feedsystem_video_go
+# short-video-feed-system
 
 > 项目介绍：本项目是一款由Go开发的高性能短视频Feed流系统，提供账号、视频、点赞、评论、关注（Social）与 Feed 等接口，并用Redis和RabbitMQ优化，同时编写了docker文件使其方便部署。
 

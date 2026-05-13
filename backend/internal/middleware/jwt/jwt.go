@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"feedsystem_video_go/internal/account"
-	"feedsystem_video_go/internal/auth"
-	rediscache "feedsystem_video_go/internal/middleware/redis"
+	"short-video-feed-system/internal/account"
+	"short-video-feed-system/internal/auth"
+	rediscache "short-video-feed-system/internal/middleware/redis"
 
 	"github.com/gin-gonic/gin"
 )

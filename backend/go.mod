@@ -1,4 +1,4 @@
-module feedsystem_video_go
+module short-video-feed-system
 
 go 1.24.5
 

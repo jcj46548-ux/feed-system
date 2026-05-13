@@ -3,11 +3,11 @@ package worker
 import (
 	"context"
 	"encoding/json"
-	"feedsystem_video_go/internal/middleware/rabbitmq"
-	"feedsystem_video_go/internal/middleware/redis"
-	"feedsystem_video_go/internal/video"
 	"fmt"
 	"log"
+	"short-video-feed-system/internal/middleware/rabbitmq"
+	"short-video-feed-system/internal/middleware/redis"
+	"short-video-feed-system/internal/video"
 	"time"
 
 	oredis "github.com/redis/go-redis/v9"

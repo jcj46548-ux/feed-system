@@ -3,8 +3,8 @@ package video
 import (
 	"context"
 	"errors"
-	"feedsystem_video_go/internal/middleware/rabbitmq"
-	rediscache "feedsystem_video_go/internal/middleware/redis"
+	"short-video-feed-system/internal/middleware/rabbitmq"
+	rediscache "short-video-feed-system/internal/middleware/redis"
 	"strings"
 
 	"gorm.io/gorm"

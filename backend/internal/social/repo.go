@@ -2,7 +2,7 @@ package social
 
 import (
 	"context"
-	"feedsystem_video_go/internal/account"
+	"short-video-feed-system/internal/account"
 
 	"gorm.io/gorm"
 )

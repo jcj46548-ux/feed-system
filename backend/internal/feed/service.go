@@ -3,10 +3,10 @@ package feed
 import (
 	"context"
 	"encoding/json"
-	rediscache "feedsystem_video_go/internal/middleware/redis"
-	"feedsystem_video_go/internal/video"
 	"fmt"
 	"log"
+	rediscache "short-video-feed-system/internal/middleware/redis"
+	"short-video-feed-system/internal/video"
 	"strconv"
 	"sync"
 	"time"

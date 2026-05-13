@@ -1,4 +1,4 @@
-# feedsystem_video_go frontend
+# short-video-feed-system frontend
 
 这是对接 `backend/`（Gin + GORM + MySQL + JWT）的一套 Vue3 前端调试 UI，覆盖全部后端路由：
 - Account：注册 / 登录 / 改密码 / 查找 / 改名 / 登出

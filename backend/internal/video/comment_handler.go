@@ -1,8 +1,8 @@
 package video
 
 import (
-	"feedsystem_video_go/internal/account"
-	"feedsystem_video_go/internal/middleware/jwt"
+	"short-video-feed-system/internal/account"
+	"short-video-feed-system/internal/middleware/jwt"
 
 	"github.com/gin-gonic/gin"
 )

@@ -1,7 +1,7 @@
 package feed
 
 import (
-	"feedsystem_video_go/internal/middleware/jwt"
+	"short-video-feed-system/internal/middleware/jwt"
 	"time"
 
 	"github.com/gin-gonic/gin"

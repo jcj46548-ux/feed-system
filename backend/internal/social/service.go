@@ -3,8 +3,8 @@ package social
 import (
 	"context"
 	"errors"
-	"feedsystem_video_go/internal/account"
-	"feedsystem_video_go/internal/middleware/rabbitmq"
+	"short-video-feed-system/internal/account"
+	"short-video-feed-system/internal/middleware/rabbitmq"
 )
 
 type SocialService struct {

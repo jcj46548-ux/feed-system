@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"time"
 
-	rediscache "feedsystem_video_go/internal/middleware/redis"
+	rediscache "short-video-feed-system/internal/middleware/redis"
 )
 
 // 更新视频流行度缓存

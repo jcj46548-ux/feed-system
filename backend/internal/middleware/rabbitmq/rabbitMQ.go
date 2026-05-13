@@ -6,7 +6,7 @@ import (
 	"encoding/hex"
 	"encoding/json"
 	"errors"
-	"feedsystem_video_go/internal/config"
+	"short-video-feed-system/internal/config"
 	"strconv"
 	"time"
 
