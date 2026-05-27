@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import { computed, ref, watch } from 'vue'
+
 import type { FeedVideoItem } from '../api/types'
 
 const props = defineProps<{
@@ -11,6 +13,17 @@ const emit = defineEmits<{
   (e: 'toggle-like', item: FeedVideoItem): void
 }>()
 
+const imageBroken = ref(false)
+const hasCover = computed(() => Boolean(props.item.cover_url) && !imageBroken.value)
+const fallbackInitial = computed(() => props.item.title.trim().charAt(0).toUpperCase() || '#')
+
+watch(
+  () => props.item.cover_url,
+  () => {
+    imageBroken.value = false
+  },
+)
+
 function onToggle() {
   emit('toggle-like', props.item)
 }
@@ -19,7 +32,8 @@ function onToggle() {
 <template>
   <div class="feed-card">
     <div class="cover">
-      <img :src="item.cover_url" :alt="item.title" loading="lazy" />
+      <img v-if="hasCover" :src="item.cover_url" :alt="item.title" loading="lazy" @error="imageBroken = true" />
+      <div v-else class="cover-fallback" aria-hidden="true">{{ fallbackInitial }}</div>
     </div>
     <div class="content">
       <div class="row" style="justify-content: space-between">
@@ -75,6 +89,19 @@ function onToggle() {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.cover-fallback {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(135deg, rgba(254, 44, 85, 0.24), rgba(37, 244, 238, 0.18)),
+    rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 42px;
+  font-weight: 800;
 }
 
 .content {
