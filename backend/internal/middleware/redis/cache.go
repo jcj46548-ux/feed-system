@@ -20,3 +20,13 @@ func (c *Client) Del(ctx context.Context, key string) error {
 func (c *Client) MGet(cacheCtx context.Context, cacheKeys ...string) ([]interface{}, error) {
 	return c.rdb.MGet(cacheCtx, cacheKeys...).Result()
 }
+
+// SetBatchBytes pipelines cache writes without dropping per-key expiration.
+func (c *Client) SetBatchBytes(ctx context.Context, entries map[string][]byte, ttl time.Duration) error {
+	pipe := c.rdb.Pipeline()
+	for key, value := range entries {
+		pipe.Set(ctx, key, value, ttl)
+	}
+	_, err := pipe.Exec(ctx)
+	return err
+}
